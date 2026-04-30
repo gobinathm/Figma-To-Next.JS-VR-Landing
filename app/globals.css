@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+Great+Primer+SC&family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Oswald:wght@400&family=Roboto:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --page-bg: #09010e;
+  --plasma: #b936f5;
+  --orchid: #c64c85;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: #fff;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-[1220px] px-5 sm:px-8 lg:px-10;
+  }
+
+  .cta-button {
+    @apply inline-flex items-center justify-center rounded-[4px] bg-pink-cta px-7 py-3 text-sm font-bold text-white shadow-[0_0_0_rgba(185,54,245,0)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(185,54,245,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-plasma focus-visible:ring-offset-2 focus-visible:ring-offset-ink;
+  }
+
+  .glass-panel {
+    @apply border border-[rgba(185,54,245,0.25)] bg-glass-panel shadow-glow backdrop-blur-md;
+  }
+
+  .orb {
+    @apply pointer-events-none absolute rounded-full blur-3xl;
+  }
+}

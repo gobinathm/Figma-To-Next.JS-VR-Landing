@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 318.248 153.284" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Ellipse 18">
+<g filter="url(#filter0_i_0_5)">
+<ellipse cx="159.124" cy="76.6421" rx="158.018" ry="75.5359" fill="var(--fill-0, #C53050)"/>
+</g>
+<path d="M159.124 0.553483C202.823 0.553483 242.412 9.01916 271.097 22.7312C299.742 36.424 317.695 55.4482 317.695 76.6424C317.695 97.8364 299.742 116.861 271.097 130.553C242.412 144.265 202.823 152.731 159.124 152.731C115.425 152.731 75.8353 144.266 47.1502 130.553C18.5056 116.861 0.553643 97.8364 0.553483 76.6424C0.553483 55.4482 18.5055 36.424 47.1502 22.7312C75.8354 9.0191 115.425 0.553503 159.124 0.553483Z" stroke="var(--stroke-0, #EB4468)" stroke-width="1.10622"/>
+</g>
+<defs>
+<filter id="filter0_i_0_5" x="0" y="0" width="318.248" height="168.877" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="15.5924"/>
+<feGaussianBlur stdDeviation="15.5924"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.670833 0 0 0 0 0.20125 0 0 0 0 0.302478 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_5"/>
+</filter>
+</defs>
+</svg>
